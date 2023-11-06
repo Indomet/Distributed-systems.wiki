@@ -2,16 +2,16 @@
 [Home](home)
 
 #### Scope
-[Requirements](requirements)
+[Requirements](requirements)<br />
 
 #### Design
-- [Architecture](architecture)
+[Architecture](architecture)<br />
 
 #### Setup
-- [Installation](installation)
+[Installation](installation)<br />
 
-#### Deliverables
-- [MS1 Product](ms1)
-- [MS2 Product](ms2)
-- [MS3 Product](ms3)
-- [Final Release](final-release)
+#### Deliverables<br />
+[MS1 Product](ms1)<br />
+[MS2 Product](ms2)<br />
+[MS3 Product](ms3)<br />
+[Final Release](final-release)<br />
