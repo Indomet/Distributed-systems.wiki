@@ -6,6 +6,7 @@
 
 #### Design
 [Architecture](architecture)<br />
+[Issue Template](issue-template)<br />
 
 #### Setup
 [Installation](installation)<br />
