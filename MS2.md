@@ -1,1 +1,1 @@
-**MS2 Product*
+**MS2 Product**
