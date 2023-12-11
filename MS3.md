@@ -13,7 +13,10 @@ Many bug fixes and adjustments were made to work with frontend.
 - Added detailed readme
 
 ### Booking service
-
+- Adjustments were made to the model so that it fits PostgreSQL.
+- More endpoints for query purposes eg. request only available bookings.
+- docker-compose for easy build.
+- And minor bug fixes.
 ### Map service
 - Fixed models 
 
@@ -25,7 +28,7 @@ Many bug fixes and adjustments were made to work with frontend.
 
 ### Dentist frontend
 - Fixed and completed 
-
+- Added booking UI, you can now view, post re-open and cancel bookings.
 ### Admin frontend
 - Added navigation bar
 - Added UI for the error displaying
