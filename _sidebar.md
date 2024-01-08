@@ -6,6 +6,7 @@
 
 #### Design
 [Architecture](architecture)<br />
+[System Views](system-views)<br />
 [Issue Template](issue-template)<br />
 
 #### Setup
