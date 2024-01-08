@@ -25,6 +25,7 @@ Many bug fixes and adjustments were made to work with frontend.
 * Updated tests to have new schema
 
 ### Logging service
+* Added Ci tests
 
 ### Statistics service
 
