@@ -1,1 +1,29 @@
 **Final Release**
+* Testing
+* Bug fixing
+* Responsiveness
+* Load balancing using API gateway
+* Statistics service
+
+### User service
+
+Many bug fixes and adjustments were made to work with frontend.
+
+* Added delete all endpoints for dentists and patients
+* Updated readme
+* Added postman api testing
+* Added build job CI
+* Fix bugs
+
+### Booking service
+
+### Map service
+
+
+### Patient frontend
+
+
+### Dentist frontend
+
+
+### Admin frontend
