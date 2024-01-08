@@ -16,8 +16,13 @@ Many bug fixes and adjustments were made to work with frontend.
 * Fix bugs
 
 ### Booking service
+* Added filtering, pagination and sorting
+* Updated schema
+* Added more endpoints
 
 ### Map service
+* Updated schema
+* Updated tests to have new schema
 
 ### Logging service
 
