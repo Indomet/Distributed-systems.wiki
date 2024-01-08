@@ -27,9 +27,18 @@ Many bug fixes and adjustments were made to work with frontend.
 
 
 ### Patient frontend
+* Responsiveness
+* Adjust UI
+* Bug fixing
 
 
 ### Dentist frontend
+* Responsiveness
+* Adjust UI
+* Bug fixing
 
 
 ### Admin frontend
+* Responsiveness
+* Adjust UI
+* Bug fixing
