@@ -19,6 +19,12 @@ Many bug fixes and adjustments were made to work with frontend.
 
 ### Map service
 
+### Logging service
+
+### Statistics service
+
+### Api gateway
+
 
 ### Patient frontend
 
