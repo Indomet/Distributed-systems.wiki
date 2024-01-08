@@ -24,7 +24,9 @@ Many bug fixes and adjustments were made to work with frontend.
 ### Statistics service
 
 ### Api gateway
-
+* Routing: Directs client requests to the appropriate microservice.
+* Load Balancing: Distributes incoming requests across multiple instances.
+* Caching: Stores responses to requests to improve performance and reduce load on backend services.
 
 ### Patient frontend
 * Responsiveness
