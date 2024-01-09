@@ -1,3 +1,6 @@
+# 4+1 View Model
+We describe our system architecture using the 4+1 view model [1].
+
 ## Scenarios View - Use Case Diagram
 ![image](uploads/79287bfe0b8b696e3cad986deaab30f3/image.png)
 
@@ -13,3 +16,6 @@
 
 ## Physical View - Deployment Diagram
 ![ToothCheck_Deployment_Diagram](uploads/b08326dd6384733452fe29fb9f68c737/ToothCheck_Deployment_Diagram.png)
+
+### References
+[1] Kruchten, P. B. (1995). The 4+ 1 view model of architecture. IEEE software, 12(6), 42-50.
