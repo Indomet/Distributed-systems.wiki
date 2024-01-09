@@ -48,7 +48,7 @@ We will be using a modified Agile Development Process, where each sprint corresp
 | 2023-12-13     | Wednesday | :rocket: MS3 Deliverables / MS3 sprint review meeting   |
 | 2023-12-15     | Friday    | MS3 retrospective meeting                      |
 | 2024-01-09     | Tuesday   | :rocket: :rocket: :rocket: Final Project Submission                       |
-| 2024-01-10     | Wednesday | :rocket: :rocket: :rocket: Final Presentations                             |
+| 2024-01-12     | Friday | :rocket: :rocket: :rocket: Final Presentations                             |
 
 **Group members:**
 
