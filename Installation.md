@@ -103,11 +103,9 @@ Clone the notification service repository from Git:
 git clone git@git.chalmers.se:courses/dit355/2023/student-teams/dit356-2023-04/notification-service.git
 ```
 
-#### Setup Notification Service
-
 After configuring the .env file as described in the readme, run the following script:
 ```
-cd src
+cd notification-service\src
 python .\mqtt_handler.py
 ```
 Create, cancel, or repost a booking to prompt OAuth 2.0 authorization in browser. Sign-in with mailing service gmail account. You will receive a `token.json`.
@@ -119,6 +117,30 @@ cd src
 docker build -t notification-service .
 docker run -p 4000:80 notification-service
 ```
+
+### Statistics Service Setup
+#### Clone the Statistics Service Repository
+
+Clone the statistics service repository from Git:
+
+```bash
+git clone git@git.chalmers.se:courses/dit355/2023/student-teams/dit356-2023-04/statistics-service.git
+```
+
+#### Setup Statistics Service
+
+Navigate to the `statistics-service` directory and build and run the Docker container:
+
+```bash
+cd statistics-service
+docker build -t statistics-service .
+docker run -p 5177:5177 statistics-service
+```
+
+#### User Service Setup
+
+Follow the [readme ](https://git.chalmers.se/courses/dit355/2023/student-teams/dit356-2023-04/users-service)file in the repo.
+
 ### Verify the Running Containers:
 
 You can check the status of the running containers to ensure everything is working as expected:
