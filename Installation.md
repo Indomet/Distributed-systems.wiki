@@ -105,12 +105,19 @@ git clone git@git.chalmers.se:courses/dit355/2023/student-teams/dit356-2023-04/n
 
 #### Setup Notification Service
 
-Navigate to the `notification-service` directory and build and run the Docker container:
+After configuring the .env file as described in the readme, run the following script:
+```
+cd src
+python .\mqtt_handler.py
+```
+Create, cancel, or repost a booking to prompt OAuth 2.0 authorization in browser. Sign-in with mailing service gmail account. You will receive a `token.json`.
+
+Navigate to the `src` directory and build and run the Docker container:
 
 ```bash
-cd notification-service
-docker-compose build
-docker-compose up -d
+cd src
+docker build -t notification-service .
+docker run -p 4000:80 notification-service
 ```
 ### Verify the Running Containers:
 
