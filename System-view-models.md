@@ -2,7 +2,7 @@
 ![image](uploads/79287bfe0b8b696e3cad986deaab30f3/image.png)
 
 ## Logical View - ER Diagram
-**Note:** id denotes postgres ID, whereas objectID denotes mongoDB ID -- this is important for database consistency
+**Important Remark:** id denotes postgres ID, whereas objectID denotes mongoDB ID -- this is important for database consistency
 ![ToothCheck_ER_Diagram](uploads/3f24cb6c644703fa87fcb95f35b806f9/ToothCheck_ER_Diagram.png)
 
 ## Process View - Sequence Diagram 
