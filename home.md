@@ -24,7 +24,7 @@ We will be using a modified Agile Development Process, where each sprint corresp
 2023-12-15 Friday: MS3 retrospective meeting
 
 2024-01-09 Tuesday: Final Project Submission
-2024-01-10 Wednesday: Final Presentations
+2024-01-12 Friday: Final Presentations
 
 ```
 
