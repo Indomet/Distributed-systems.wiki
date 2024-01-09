@@ -1,4 +1,4 @@
-# Deliverables
+**Deliverables**
 * Load balancing, caching, timeouts, and rate limiting with API gateway
 * Statistics service
 * Testing
