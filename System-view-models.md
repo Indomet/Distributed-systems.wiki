@@ -9,6 +9,7 @@ We describe our system architecture using the 4+1 view model [1].
 ![ToothCheck_ER_Diagram](uploads/3f24cb6c644703fa87fcb95f35b806f9/ToothCheck_ER_Diagram.png)
 
 ## Process View - Sequence Diagram 
+**Typical Use Case:** patient logs in and creates a booking.
 ![Screenshot_2024-01-09_085512](uploads/b77a3ffece8c2d0c5e424635ee0306b7/Screenshot_2024-01-09_085512.png)
 
 ## Development View - Component Diagram
