@@ -1,10 +1,11 @@
+# Summary of Deliverables
 * Load balancing, caching, timeouts, and rate limiting with API gateway
 * Statistics service
 * Testing
 * Bug fixing
 * Responsiveness of frontends
 
-##
+## 
 ### User service
 Many bug fixes and adjustments were made to work with frontend.
 * Added delete all endpoints for dentists and patients
