@@ -5,7 +5,6 @@
 Before installing any of the parts, you need to have Docker installed.
 
 - [Docker](https://www.docker.com/)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 
 ### 1. Clone the Repository:
