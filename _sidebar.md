@@ -1,18 +1,18 @@
-#### Home
+#### **Home**
 [Home](home)
 
-#### Scope
+#### **Scope**
 [Requirements](requirements)<br />
 
-#### Design
+#### **Design**
 [Architecture](architecture)<br />
-[System Views](System view models)<br />
+[System Views](System-view-models)<br />
 [Issue Template](issue-template)<br />
 
-#### Setup
+#### **Setup**
 [Installation](installation)<br />
 
-#### Deliverables<br />
+#### **Deliverables**<br />
 [MS1 Product](ms1)<br />
 [MS2 Product](ms2)<br />
 [MS3 Product](ms3)<br />
